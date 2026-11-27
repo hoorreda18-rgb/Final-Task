@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الذكاء الاصطناعي في التعليم - بحث أكاديمي</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap');
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #f8f9ff;
+            color: #2d3748;
+            line-height: 1.8;
+            transition: background-color 0.4s ease;
+        }
+        header {
+            background: linear-gradient(135deg, #6c63ff, #48bb78);
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+        }
+        header h1 { font-size: 2.5rem; margin-bottom: 10px; }
+        header p { font-size: 1.1rem; opacity: 0.95; }
+        .container { max-width: 900px; margin: -30px auto 0; padding: 20px; }
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 25px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+        }
+        h2 { color: #6c63ff; margin-bottom: 15px; font-size: 1.6rem; border-right: 4px solid #6c63ff; padding-right: 12px; }
+        h3 { color: #2d3748; margin: 20px 0 10px; }
+        p { margin-bottom: 15px; font-size: 1.05rem; }
+        ul { margin: 15px 25px; }
+        li { margin-bottom: 8px; }
+        .buttons { display: flex; gap: 15px; flex-wrap: wrap; justify-content: center; margin: 20px 0; }
+        button {
+            background: #6c63ff;
+            color: white;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 25px;
+            font-family: 'Cairo';
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            
+            
+            transition: all 0.3s;
+        }
+        button:hover { background: #5a52d5; transform: translateY(-2px); box-shadow: 0 5px 15px rgba(108,99,255,0.3); }
+        button.secondary { background: #48bb78; }
+        button.secondary:hover { background: #38a169; }
+        #welcomeMsg {
+            display: none;
+            background: #ebf8ff;
+            border: 2px dashed #6c63ff;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            font-weight: 700;
+            color: #6c63ff;
+            font-size: 1.2rem;
+            margin-top: 20px;
+            animation: fadeIn 0.5s;
+        }
+        #extraSection { display: none; margin-top: 20px; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; border-radius: 12px; overflow: hidden; }
+        th, td { padding: 12px 15px; text-align: right; border: 1px solid #e2e8f0; }
+        th { background: #6c63ff; color: white; }
+        tr:nth-child(even) { background: #f7fafc; }
+        footer { text-align: center; padding: 30px; color: #a0aec0; font-size: 0.9rem; }
+        @keyframes fadeIn { from {opacity:0; transform:translateY(10px);} to {opacity:1; transform:translateY(0);} }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>الذكاء الاصطناعي في التعليم</h1>
+        <p>بحث أكاديمي - كيف يغير الـ AI مستقبل التعلم</p>
+    </header>
+
+    <div class="container">
+        <div class="card" style="text-align:center;">
+            <div class="buttons">
+                <button onclick="showWelcome()">✨ اضغط للترحيب</button>
+                <button class="secondary" onclick="changeBg()">🎨 تغيير لون الخلفية</button>
+                <button onclick="toggleSection()">📚 إظهار/إخفاء الجدول</button>
+            </div>
+            <div id="welcomeMsg"></div>
+        </div>
+
+        <div class="card">
+            <h2>المقدمة</h2>
+            <p>شهد قطاع التعليم في السنوات الأخيرة ثورة حقيقية بفضل دخول تقنيات الذكاء الاصطناعي. لم يعد التعلم مقتصراً على الكتاب والسبورة، بل أصبح تفاعلياً، شخصياً، ومتاحاً في أي وقت. يهدف هذا البحث إلى استعراض أهم تطبيقات الذكاء الاصطناعي في التعليم وفوائده وتحدياته.</p>
+        </div>
+
+        <div class="card">
+            <h2>أهم تطبيقات الذكاء الاصطناعي</h2>
+            <h3>1. التعلم المخصص (Personalized Learning)</h3>
+            <p>تقوم الأنظمة الذكية بتحليل مستوى كل طالب ونقاط قوته وضعفه، ثم تقدم له خطة تعلم خاصة به تناسب سرعته وأسلوبه.</p>
+            <h3>2. المساعد الذكي والشات بوت</h3>
+            <p>روبوتات الدردشة مثل ChatGPT أصبحت قادرة على الإجابة على أسئلة الطلاب، شرح الدروس الصعبة، ومساعدتهم في حل الواجبات على مدار 24 ساعة.</p>
+            <ul>
+                <li>توفير الوقت للمعلمين</li>
+                <li>دعم فوري للطلاب</li>
+                <li>تحسين التفاعل والمشاركة</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>الفوائد والتحديات</h2>
+            <p>من أبرز الفوائد زيادة كفاءة العملية التعليمية وجعل التعليم أكثر متعة. لكن هناك تحديات مثل الحاجة لتدريب المعلمين، وضمان خصوصية بيانات الطلاب.</p>
+            
+            <div id="extraSection">
+                <table>
+                    <tr><th>الجانب</th><th>الفائدة</th><th>التحدي</th></tr>
+                    <tr><td>للطالب</td><td>تعلم حسب مستواه</td><td>قد يقل التواصل البشري</td></tr>
+                    <tr><td>للمعلم</td><td>توفير الوقت في التصحيح</td><td>يحتاج تدريب مستمر</td></tr>
+                    <tr><td>للمدرسة</td><td>تحليل أداء دقيق</td><td>تكلفة أولية عالية</td></tr>
+                </table>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>الخاتمة</h2>
+            <p>الذكاء الاصطناعي ليس بديلاً عن المعلم، بل هو أداة قوية في يده. المستقبل هو للتعليم الهجين الذي يجمع بين ذكاء الإنسان وذكاء الآلة لخلق تجربة تعلم أفضل للجميع.</p>
+        </div>
+    </div>
+
+    <footer>تم إعداد هذا البحث بواسطة حور - مادة تطبيقات الحاسب - 2026</footer>
+
+    <script>
+        function showWelcome() {
+            const msg = document.getElementById('welcomeMsg');
+            const name = "يا حور";
+            msg.style.display = 'block';
+            msg.innerHTML = `أهلاً وسهلاً بك ${name} في موقعي البحثي! 💜 نتمنى لك قراءة ممتعة ومفيدة`;
+            alert('مرحباً بك في بحثي عن الذكاء الاصطناعي في التعليم! ✨');
+        }
+        const colors = ['#f8f9ff', '#fff5f5', '#f0fff4', '#ebf8ff', '#faf5ff'];
+        let colorIndex = 0;
+        function changeBg() {
+            colorIndex = (colorIndex + 1) % colors.length;
+            document.body.style.backgroundColor = colors[colorIndex];
+        }
+        function toggleSection() {
+            const sec = document.getElementById('extraSection');
+            sec.style.display = (sec.style.display === 'none' || sec.style.display === '') ? 'block' : 'none';
+        }
+    </script>
+</body>
+</html>
